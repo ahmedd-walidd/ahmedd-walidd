@@ -2,7 +2,7 @@
 
 I build web and mobile apps with React, React Native and TypeScript. At **Hiryo**, I built mobile UI components and connected them to backend APIs during a three-month internship.
 
-I’m working toward a career in **AI engineering**. I’m learning how to build chat applications in Python using language models I run locally with Ollama.
+I’m actively transitioning into **AI engineering** and looking for opportunities to apply my software engineering background, expand my technical skills, and learn through real-world projects and collaboration with experienced engineers.
 
 I’m studying Computer Science and Engineering at the **German University in Cairo** and expect to graduate in mid-2027. I’m looking for software engineering internships and graduate roles.
 
