@@ -10,7 +10,5 @@ I’m studying Computer Science and Engineering at the **German University in Ca
 | --- | --- |
 | [Algorithmic Complexity Visualizer](https://github.com/ahmedd-walidd/The-Algorithmic-Complexity-Visualizer) | Race BFS and A* on the same maze. The [validation code](https://github.com/ahmedd-walidd/The-Algorithmic-Complexity-Visualizer/blob/main/scripts/validateAlgorithms.js) checks that both find equally short paths and that A* breaks ties consistently. |
 | [Expense Tracker](https://github.com/ahmedd-walidd/ExpenseTracker-master) | Follow an expense edit through [TanStack Query](https://github.com/ahmedd-walidd/ExpenseTracker-master/blob/main/hooks/useExpenses.ts) to see how the transaction list and spending totals stay in sync. |
-| [Albumify](https://github.com/ahmedd-walidd/Albumify) | Search Spotify’s catalog through a Node.js and Express API that caches access tokens and limits requests per IP. |
-| [SubReminder](https://github.com/ahmedd-walidd/SubReminder) | Track recurring costs in Expo and send renewal reminders through Supabase Edge Functions. |
 
 [Connect with me on LinkedIn](https://www.linkedin.com/in/ahmed-walid-05205622a/)
